@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Lingeshwar 👋</h1>
-<h3 align="center">Software & Machine Learning Engineer · Healthcare AI</h3>
+<h3 align="center">Software & Machine Learning Engineer </h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lingeshwar-/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -14,7 +14,7 @@ B.Tech IT student at SASTRA (2028), with internships at **IITM Pravartak** and *
 ### 🔭 What I work on
 - **Speech & LLMs**: real-time multilingual transcription and LLM fine-tuning
 - **Computer vision**: medical imaging and segmentation
-- **Machine learning**: predictive modeling for healthcare research
+- **Machine learning**: predictive modeling and model evaluation
 - **Backend engineering**: REST APIs, WebSockets and deployment
 
 ### 🛠️ Tech stack
